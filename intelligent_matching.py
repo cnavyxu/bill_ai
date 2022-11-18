@@ -73,9 +73,10 @@ def f_dp(b1,c1,constitue,residual1,best,log):
             dp[i-1],
             np.hstack((
                 np.zeros(bi_amount),
-                dp[i-1][0:c1-bi_amount+1]+bi_amount))),
+                dp[i-1][0:c1-bi_amount+1]+bi_amount))
+        ),
             0)
-        if not best and (c1-dp[i][-1] < residual1):
+        if not best and (c1-dp[i][-1] < residual1):   #todo 这好像有点问题x
             log.append({'i':i,'c1':c1,'dp':dp[i][-1],'residual1':residual1})
             print(log[-1])
             break
@@ -110,7 +111,7 @@ def f_dp(b1,c1,constitue,residual1,best,log):
     return constitue
 
 # 预处理，对票据排序
-def f_pretreatment(w, c, sortmode=1):
+def  f_pretreatment(w, c, sortmode=1):
     bills = pd.DataFrame({
         'amount': [a['amount'] for a in w]},
         index=[a['id'] for a in w])
@@ -188,7 +189,7 @@ def pack(w, c, payment_order_id='', sortmode=0, residual=10000):
 
         b = [bill(bills['amount'].values[i],bills.index[i],i) for i in range(len(bills))]
         c = int(c*100)
-        residual = int(residual*100)
+        residual = int(residual*100)    #todo 这里可以优化
         log.append({'mode':sortmode,'total_bill_num':len(w),'free_bill_num':len(b),'payamount':c,'residual':residual})
         print(log[-1])
         tail_0_digits = min(min([f_tail_0_digits(i.amount) for i in b]),f_tail_0_digits(c))
@@ -206,7 +207,8 @@ def pack(w, c, payment_order_id='', sortmode=0, residual=10000):
             #先获得票据和金额的最大精确度
             #每一轮筛选出可用的票据，0<x<=c
             #b1,c1是本轮循环中用到的票据和付款单金额
-            memory_limit_0_digits,c1,residual1 = f_memory(len(b0),c0,residual0,log)
+            t1 = time.time()
+            memory_limit_0_digits,c1,residual1 = f_memory(len(b0),c0,residual0,log)   #todo 这步干嘛的
             for i in b0:
                 i.memory_limit_amount = math.ceil(i.dislodge_0_amount/10**memory_limit_0_digits)
             b1 = [i for i in b0 if (i.memory_limit_amount>0) and (i.memory_limit_amount<=c1) and (not i.used)]
@@ -234,7 +236,8 @@ def pack(w, c, payment_order_id='', sortmode=0, residual=10000):
                 'time':f'{t[-1]-t[-2]}second'})
             print(log[-1])
             k += 1
-
+            t2 = time.time()
+            print('---------------{}--------------------'.format(t2-t1))
         real_total_best_amount = sum([i.amount for i in b if i.used])
         amount_gap = c - real_total_best_amount
         
@@ -246,7 +249,6 @@ def pack(w, c, payment_order_id='', sortmode=0, residual=10000):
             'billids':bill_id,
             'time':t2-t1
             }
-
         if print_:
             a = [{'amount':bills.loc[i,'amount'],'id':i} for i in bill_id]
             log.append(a)

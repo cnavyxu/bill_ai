@@ -67,6 +67,7 @@ class bill_AI_batch(RequestHandler):
 
         return response
 
+
 app = Application([
     (r"/", IndexHandler),
     (r'/bill_AI', bill_AI),

@@ -1,0 +1,3 @@
+解压zip文件
+chmod +x ./start.sh
+start.sh 端口号
