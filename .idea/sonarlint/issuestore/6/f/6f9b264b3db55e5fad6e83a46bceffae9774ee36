@@ -1,0 +1,54 @@
+
+Mpython:S1066­"/Merge this if statement with the enclosing one.(Ï¹ËÇüÿÿÿÿ
+Mpython:S1066»"/Merge this if statement with the enclosing one.(šÒÛÔşÿÿÿÿ
+Mpython:S1066ê"/Merge this if statement with the enclosing one.(¸íŒîùÿÿÿÿ
+Mpython:S1066“"/Merge this if statement with the enclosing one.(šÒÛÔşÿÿÿÿ
+Hpython:S1066˜"/Merge this if statement with the enclosing one.(ãÑƒ¯
+Mpython:S1066×"/Merge this if statement with the enclosing one.(šÒÛÔşÿÿÿÿ
+Mpython:S1066"/Merge this if statement with the enclosing one.(¶¿¶úÿÿÿÿ
+Hpython:S1066Å"/Merge this if statement with the enclosing one.(ººê»
+Hpython:S1066Ê"/Merge this if statement with the enclosing one.(ººê»
+Hpython:S1066"/Merge this if statement with the enclosing one.(—È
+Mpython:S1066ù	"/Merge this if statement with the enclosing one.(¶¿¶úÿÿÿÿ
+6python:S1255"Remove this commented out code.( ¯›å
+@python:S108Z")Either remove or fill this block of code.(ã‘Û¾
+Apython:S108€")Either remove or fill this block of code.(ã‘Û¾
+npython:S3776—"URefactor this function to reduce its Cognitive Complexity from 154 to the 15 allowed.(¤¬²È
+Apython:S108å")Either remove or fill this block of code.(ã‘Û¾
+Apython:S108í")Either remove or fill this block of code.(ã‘Û¾
+Apython:S108ş")Either remove or fill this block of code.(ã‘Û¾
+Apython:S108ˆ")Either remove or fill this block of code.(ã‘Û¾
+mpython:S3776õ"TRefactor this function to reduce its Cognitive Complexity from 44 to the 15 allowed.(ò¼ÿ
+Apython:S108–")Either remove or fill this block of code.(ã‘Û¾
+Apython:S108£")Either remove or fill this block of code.(ã‘Û¾
+Apython:S108¬")Either remove or fill this block of code.(ã‘Û¾
+Apython:S108Â")Either remove or fill this block of code.(ã‘Û¾
+Dpython:S1481â"+Remove the unused local variable "cut_num".(¨ŠÔ¤
+Ipython:S1481ç"+Remove the unused local variable "cut_num".(åËûùÿÿÿÿ
+<python:S125ò"Remove this commented out code.(ìõúÿÿÿÿÿ
+Dpython:S1481€"+Remove the unused local variable "cut_num".(¨ŠÔ¤
+Ipython:S1481…"+Remove the unused local variable "cut_num".(åËûùÿÿÿÿ
+7python:S125ü"Remove this commented out code.(Ë˜Ë½
+<python:S125"Remove this commented out code.(ìõúÿÿÿÿÿ
+wpython:S117¨"ZRename this parameter "minSplitAmount" to match the regular expression ^[_a-z][a-z0-9_]*$.(Ôø¦ûÿÿÿÿ
+rpython:S3776¨"TRefactor this function to reduce its Cognitive Complexity from 26 to the 15 allowed.(Ôø¦ûÿÿÿÿ
+wpython:S117ı"ZRename this parameter "minSplitAmount" to match the regular expression ^[_a-z][a-z0-9_]*$.(ƒûœßúÿÿÿÿ
+rpython:S3776ı"TRefactor this function to reduce its Cognitive Complexity from 30 to the 15 allowed.(ƒûœßúÿÿÿÿ
+rpython:S117Ã"ZRename this parameter "minSplitAmount" to match the regular expression ^[_a-z][a-z0-9_]*$.(öºû
+mpython:S3776Ã"TRefactor this function to reduce its Cognitive Complexity from 20 to the 15 allowed.(öºû
+{python:S117Ÿ"^Rename this local variable "propertiesKey" to match the regular expression ^[_a-z][a-z0-9_]*$.(µÙ˜Àşÿÿÿÿ
+xpython:S117 "`Rename this local variable "propertiesValue" to match the regular expression ^[_a-z][a-z0-9_]*$.(÷–ùå
+Kpython:S1481"-Remove the unused local variable "sortlevel".(§›ãêúÿÿÿÿ
+rpython:S3776„"TRefactor this function to reduce its Cognitive Complexity from 38 to the 15 allowed.(¾Ş›°üÿÿÿÿ
+<python:S125®"Remove this commented out code.(ì¼ÿøÿÿÿÿ
+7python:S125‰"Remove this commented out code.(ôÄÇ¸
+{python:S117â"^Rename this local variable "propertiesKey" to match the regular expression ^[_a-z][a-z0-9_]*$.(µÙ˜Àşÿÿÿÿ
+xpython:S117ã"`Rename this local variable "propertiesValue" to match the regular expression ^[_a-z][a-z0-9_]*$.(÷–ùå
+Kpython:S1481á"-Remove the unused local variable "sortlevel".(§›ãêúÿÿÿÿ
+spython:S3776¶"URefactor this function to reduce its Cognitive Complexity from 187 to the 15 allowed.(Ç›Şªüÿÿÿÿ
+7python:S125Ã"Remove this commented out code.(¥ñï
+Apython:S108Ù")Either remove or fill this block of code.(ã‘Û¾
+Apython:S108í")Either remove or fill this block of code.(ã‘Û¾
+<python:S125Ç	"Remove this commented out code.(˜¦öçşÿÿÿÿ
+Apython:S108’
+")Either remove or fill this block of code.(ã‘Û¾

@@ -1,0 +1,1 @@
+{"success": 1, "schemes": [{"payment_order_id": "ac39dfa4ac1d44f9810df5c571afeeea", "payamount": 50000, "leftpayamount": 0, "billVos": [{"id": "583f5dff58624224a650b7e1660a74f8", "useAmount": 50000, "childBillFrom": null, "childBillTo": null}], "residual": 10000.0, "minSplitAmount": 0}], "total_time": 0.0002067089080810547, "completed_num": 1}

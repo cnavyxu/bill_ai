@@ -19,7 +19,7 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1c329bf7-1063-432e-9969-aa2c9c5e3b53" name="Default Changelist" comment="" />
+    <list default="true" id="6d3b26ee-b7f0-4f13-96f8-f384edc23c8d" name="Default Changelist" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,7 +35,8 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectId" id="2HW1Og2FOuZOyYWnNvmfP4DAioF" />
+  <component name="ProjectId" id="2Wpn5bWA9aRRotm1VGQCcKQ6pjx" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -44,7 +45,7 @@
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/src" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
     <property name="node.js.detected.package.eslint" value="true" />
     <property name="node.js.detected.package.tslint" value="true" />
     <property name="node.js.path.for.package.eslint" value="project" />
@@ -59,8 +60,8 @@
       <recent name="E:\project_py\bill_ai\fei" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.main">
-    <configuration name="ce_t" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.translate_demo">
+    <configuration name="d_look" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="bill_ai" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -73,7 +74,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fei/ce_t.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fei/d_look.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -82,29 +83,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="deploy" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="bill_ai" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/deploy.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="kkyd" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="haah" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="bill_ai" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -117,7 +96,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fei/kkyd.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fei/haah.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -140,7 +119,7 @@
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/main.py" />
-      <option name="PARAMETERS" value="" />
+      <option name="PARAMETERS" value="3266" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
       <option name="MODULE_MODE" value="false" />
@@ -148,7 +127,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="pys_te" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="request_demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="bill_ai" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -161,7 +140,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fei/pys_te.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fei/request_demo.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -170,13 +149,42 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="translate_demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="bill_ai" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/fei" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fei/translate_demo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.d_look" />
+      <item itemvalue="Python.haah" />
+      <item itemvalue="Python.main" />
+      <item itemvalue="Python.request_demo" />
+      <item itemvalue="Python.translate_demo" />
+    </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.translate_demo" />
         <item itemvalue="Python.main" />
-        <item itemvalue="Python.deploy" />
-        <item itemvalue="Python.kkyd" />
-        <item itemvalue="Python.pys_te" />
-        <item itemvalue="Python.ce_t" />
+        <item itemvalue="Python.request_demo" />
+        <item itemvalue="Python.haah" />
+        <item itemvalue="Python.d_look" />
       </list>
     </recent_temporary>
   </component>
@@ -185,15 +193,340 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="1c329bf7-1063-432e-9969-aa2c9c5e3b53" name="Default Changelist" comment="" />
-      <created>1668385994755</created>
+      <changelist id="6d3b26ee-b7f0-4f13-96f8-f384edc23c8d" name="Default Changelist" comment="" />
+      <created>1697438206948</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1668385994755</updated>
-      <workItem from="1668385996411" duration="21627000" />
-      <workItem from="1668416353267" duration="19311000" />
-      <workItem from="1668558919372" duration="18472000" />
-      <workItem from="1668663219683" duration="26990000" />
+      <updated>1697438206948</updated>
+      <workItem from="1697438212485" duration="32000" />
+      <workItem from="1697438414934" duration="2075000" />
+      <workItem from="1697460222937" duration="751000" />
+      <workItem from="1697501410673" duration="2371000" />
+      <workItem from="1697520707856" duration="2016000" />
+      <workItem from="1697548302870" duration="683000" />
+      <workItem from="1697588643287" duration="2477000" />
+      <workItem from="1697631644540" duration="3092000" />
+      <workItem from="1697675381645" duration="1245000" />
+      <workItem from="1697714832134" duration="7749000" />
+      <workItem from="1697780011100" duration="2048000" />
+      <workItem from="1697810414372" duration="1408000" />
+      <workItem from="1697954108471" duration="1440000" />
+      <workItem from="1698020617402" duration="1203000" />
+      <workItem from="1698062162268" duration="599000" />
+      <workItem from="1698107120734" duration="599000" />
+      <workItem from="1698152740832" duration="599000" />
+      <workItem from="1698193741383" duration="599000" />
+      <workItem from="1698242551522" duration="599000" />
+      <workItem from="1698281287161" duration="1205000" />
+      <workItem from="1698327913047" duration="599000" />
+      <workItem from="1698373431237" duration="599000" />
+      <workItem from="1698375304542" duration="625000" />
+      <workItem from="1698482192153" duration="1198000" />
+      <workItem from="1698627168264" duration="1137000" />
+      <workItem from="1698670830230" duration="598000" />
+      <workItem from="1698711069866" duration="4468000" />
+      <workItem from="1698756051223" duration="1194000" />
+      <workItem from="1698797473713" duration="6138000" />
+      <workItem from="1698844838413" duration="1195000" />
+      <workItem from="1698883848956" duration="2228000" />
+      <workItem from="1698912400089" duration="599000" />
+      <workItem from="1698928333239" duration="2825000" />
+      <workItem from="1699231832280" duration="1203000" />
+      <workItem from="1699317452607" duration="599000" />
+      <workItem from="1699403357590" duration="590000" />
+      <workItem from="1699448744954" duration="599000" />
+      <workItem from="1699490008924" duration="2991000" />
+      <workItem from="1699536495019" duration="599000" />
+      <workItem from="1699576852648" duration="4462000" />
+      <workItem from="1699624303870" duration="599000" />
+      <workItem from="1699688569355" duration="680000" />
+      <workItem from="1699835240522" duration="1645000" />
+      <workItem from="1699879311989" duration="1319000" />
+      <workItem from="1700008451992" duration="560000" />
+      <workItem from="1700054281899" duration="1198000" />
+      <workItem from="1700181138995" duration="599000" />
+      <workItem from="1700228021411" duration="599000" />
+      <workItem from="1700313097997" duration="599000" />
+      <workItem from="1700441203292" duration="599000" />
+      <workItem from="1700486039181" duration="599000" />
+      <workItem from="1700526680973" duration="599000" />
+      <workItem from="1700612981144" duration="598000" />
+      <workItem from="1700662259376" duration="598000" />
+      <workItem from="1701224389030" duration="3002000" />
+      <workItem from="1701347237671" duration="594000" />
+      <workItem from="1701389648774" duration="1162000" />
+      <workItem from="1701821398341" duration="1164000" />
+      <workItem from="1702014895949" duration="1058000" />
+      <workItem from="1702023375115" duration="159000" />
+      <workItem from="1702347330981" duration="1309000" />
+      <workItem from="1702426367086" duration="596000" />
+      <workItem from="1702429722760" duration="2611000" />
+      <workItem from="1702552588984" duration="820000" />
+      <workItem from="1702878117987" duration="597000" />
+      <workItem from="1703119255407" duration="591000" />
+      <workItem from="1703251126296" duration="1191000" />
+      <workItem from="1703381231700" duration="1196000" />
+      <workItem from="1703557191693" duration="597000" />
+      <workItem from="1703597672427" duration="3242000" />
+      <workItem from="1704189207267" duration="1191000" />
+      <workItem from="1704247491475" duration="596000" />
+      <workItem from="1704333894472" duration="12751000" />
+      <workItem from="1704362047943" duration="3233000" />
+      <workItem from="1704583683773" duration="1161000" />
+      <workItem from="1704611877720" duration="18040000" />
+      <workItem from="1705019144156" duration="599000" />
+      <workItem from="1705194474218" duration="600000" />
+      <workItem from="1705207780036" duration="599000" />
+      <workItem from="1705279396389" duration="723000" />
+      <workItem from="1705324344568" duration="599000" />
+      <workItem from="1705571170287" duration="1195000" />
+      <workItem from="1705740665140" duration="1197000" />
+      <workItem from="1705883692227" duration="1194000" />
+      <workItem from="1706016791896" duration="1840000" />
+      <workItem from="1706443374208" duration="598000" />
+      <workItem from="1706489203399" duration="1198000" />
+      <workItem from="1706833753538" duration="599000" />
+      <workItem from="1706861762494" duration="1196000" />
+      <workItem from="1706923613494" duration="1152000" />
+      <workItem from="1707102544443" duration="3874000" />
+      <workItem from="1708214818741" duration="18826000" />
+      <workItem from="1708563099022" duration="1198000" />
+      <workItem from="1708653043910" duration="599000" />
+      <workItem from="1708780647522" duration="598000" />
+      <workItem from="1708868456334" duration="25134000" />
+      <workItem from="1709185692834" duration="42989000" />
+      <workItem from="1710116774577" duration="49988000" />
+      <workItem from="1710546393279" duration="33618000" />
+      <workItem from="1710841249319" duration="599000" />
+      <workItem from="1710897414259" duration="6500000" />
+      <workItem from="1710980942373" duration="16240000" />
+      <workItem from="1711025174517" duration="23727000" />
+      <workItem from="1711929428614" duration="1195000" />
+      <workItem from="1712017132389" duration="5156000" />
+      <workItem from="1712048140099" duration="10712000" />
+      <workItem from="1712148143775" duration="142000" />
+      <workItem from="1712364024375" duration="1197000" />
+      <workItem from="1712536319794" duration="599000" />
+      <workItem from="1712542525107" duration="7164000" />
+      <workItem from="1712648424968" duration="10166000" />
+      <workItem from="1713141314478" duration="4339000" />
+      <workItem from="1713185406432" duration="598000" />
+      <workItem from="1713312533789" duration="26859000" />
+      <workItem from="1713381709603" duration="2512000" />
+      <workItem from="1713399336494" duration="20136000" />
+      <workItem from="1713440792906" duration="11576000" />
+      <workItem from="1713698993910" duration="8880000" />
+      <workItem from="1713831486186" duration="11581000" />
+      <workItem from="1714090190267" duration="1031000" />
+      <workItem from="1714092054001" duration="598000" />
+      <workItem from="1714263002658" duration="597000" />
+      <workItem from="1714740541230" duration="597000" />
+      <workItem from="1715041813719" duration="596000" />
+      <workItem from="1715216952481" duration="3771000" />
+      <workItem from="1715394418442" duration="1192000" />
+      <workItem from="1715645328174" duration="599000" />
+      <workItem from="1715691429644" duration="586000" />
+      <workItem from="1715819811281" duration="8728000" />
+      <workItem from="1715862682305" duration="599000" />
+      <workItem from="1716013371542" duration="5415000" />
+      <workItem from="1716241180124" duration="598000" />
+      <workItem from="1716298809720" duration="598000" />
+      <workItem from="1716385581857" duration="599000" />
+      <workItem from="1716558085264" duration="1108000" />
+      <workItem from="1716690894071" duration="1197000" />
+      <workItem from="1716788591879" duration="595000" />
+      <workItem from="1716905124326" duration="290000" />
+      <workItem from="1716941704595" duration="521000" />
+      <workItem from="1717028990880" duration="2137000" />
+      <workItem from="1717375123003" duration="5990000" />
+      <workItem from="1717419063134" duration="1198000" />
+      <workItem from="1717461175233" duration="599000" />
+      <workItem from="1717545839614" duration="1492000" />
+      <workItem from="1717747932446" duration="597000" />
+      <workItem from="1717885961542" duration="635000" />
+      <workItem from="1718065343740" duration="5827000" />
+      <workItem from="1718112062586" duration="26961000" />
+      <workItem from="1718324802692" duration="599000" />
+      <workItem from="1718371121686" duration="597000" />
+      <workItem from="1718404324705" duration="591000" />
+      <workItem from="1718455096127" duration="911000" />
+      <workItem from="1718525556503" duration="1198000" />
+      <workItem from="1718670519407" duration="1197000" />
+      <workItem from="1718715417490" duration="598000" />
+      <workItem from="1718801105613" duration="3085000" />
+      <workItem from="1718962726303" duration="552000" />
+      <workItem from="1719100211838" duration="3491000" />
+      <workItem from="1719275077451" duration="1797000" />
+      <workItem from="1719320857675" duration="908000" />
+      <workItem from="1719479559834" duration="892000" />
+      <workItem from="1719579301793" duration="912000" />
+      <workItem from="1719878183812" duration="594000" />
+      <workItem from="1719968654377" duration="1539000" />
+      <workItem from="1720052090996" duration="3272000" />
+      <workItem from="1720098200279" duration="503000" />
+      <workItem from="1720232064824" duration="1198000" />
+      <workItem from="1720339967751" duration="599000" />
+      <workItem from="1720397116046" duration="3481000" />
+      <workItem from="1720443869365" duration="595000" />
+      <workItem from="1720485397288" duration="599000" />
+      <workItem from="1720530571106" duration="598000" />
+      <workItem from="1720570689603" duration="1068000" />
+      <workItem from="1720657323142" duration="2955000" />
+      <workItem from="1720874775889" duration="599000" />
+      <workItem from="1721002333353" duration="1202000" />
+      <workItem from="1721047979837" duration="878000" />
+      <workItem from="1721087772959" duration="1261000" />
+      <workItem from="1721546218516" duration="1197000" />
+      <workItem from="1721608420659" duration="598000" />
+      <workItem from="1721654072914" duration="1116000" />
+      <workItem from="1721867237832" duration="598000" />
+      <workItem from="1721887603709" duration="599000" />
+      <workItem from="1721953812220" duration="598000" />
+      <workItem from="1722067210698" duration="1198000" />
+      <workItem from="1722156923998" duration="10749000" />
+      <workItem from="1722256944248" duration="1197000" />
+      <workItem from="1722342319812" duration="9816000" />
+      <workItem from="1722429857649" duration="3091000" />
+      <workItem from="1722517722792" duration="22800000" />
+      <workItem from="1722601741079" duration="14187000" />
+      <workItem from="1722816606880" duration="18746000" />
+      <workItem from="1722863068956" duration="22381000" />
+      <workItem from="1722980456331" duration="46142000" />
+      <workItem from="1723162420286" duration="9875000" />
+      <workItem from="1723431301946" duration="1659000" />
+      <workItem from="1723595410909" duration="10919000" />
+      <workItem from="1723966119905" duration="599000" />
+      <workItem from="1724027926009" duration="1198000" />
+      <workItem from="1724231123862" duration="2050000" />
+      <workItem from="1724285869422" duration="3729000" />
+      <workItem from="1724631975264" duration="2273000" />
+      <workItem from="1724717359511" duration="11246000" />
+      <workItem from="1724803676730" duration="6024000" />
+      <workItem from="1724976039571" duration="599000" />
+      <workItem from="1725254864003" duration="20807000" />
+      <workItem from="1725409004823" duration="1210000" />
+      <workItem from="1725581990145" duration="1809000" />
+      <workItem from="1725927564968" duration="1793000" />
+      <workItem from="1726058333608" duration="13000" />
+      <workItem from="1727228780044" duration="3063000" />
+      <workItem from="1727309357228" duration="599000" />
+      <workItem from="1727357218475" duration="599000" />
+      <workItem from="1727527063861" duration="3037000" />
+      <workItem from="1728349301465" duration="2825000" />
+      <workItem from="1728520417569" duration="8852000" />
+      <workItem from="1728691695184" duration="3372000" />
+      <workItem from="1728736275077" duration="597000" />
+      <workItem from="1728825878188" duration="617000" />
+      <workItem from="1728866566139" duration="1130000" />
+      <workItem from="1729000127142" duration="510000" />
+      <workItem from="1729065941555" duration="5486000" />
+      <workItem from="1729124372328" duration="4199000" />
+      <workItem from="1729209905968" duration="5355000" />
+      <workItem from="1729306130427" duration="706000" />
+      <workItem from="1729561521842" duration="330000" />
+      <workItem from="1729600130896" duration="4382000" />
+      <workItem from="1729745368390" duration="336000" />
+      <workItem from="1729815209533" duration="599000" />
+      <workItem from="1730344958124" duration="614000" />
+      <workItem from="1730420866145" duration="1197000" />
+      <workItem from="1730680336685" duration="1214000" />
+      <workItem from="1730787429123" duration="599000" />
+      <workItem from="1730795720074" duration="599000" />
+      <workItem from="1730853520694" duration="4624000" />
+      <workItem from="1730938305303" duration="1198000" />
+      <workItem from="1731024906111" duration="598000" />
+      <workItem from="1731370592872" duration="599000" />
+      <workItem from="1732519359418" duration="834000" />
+      <workItem from="1732580924886" duration="3031000" />
+      <workItem from="1732668599188" duration="1835000" />
+      <workItem from="1733100133328" duration="598000" />
+      <workItem from="1733471683882" duration="4877000" />
+      <workItem from="1733816181077" duration="5180000" />
+      <workItem from="1733876790253" duration="1227000" />
+      <workItem from="1735025000060" duration="4791000" />
+      <workItem from="1735087648775" duration="599000" />
+      <workItem from="1735193338513" duration="1971000" />
+      <workItem from="1735611824670" duration="1191000" />
+      <workItem from="1739411219696" duration="45525000" />
+      <workItem from="1739924803869" duration="1403000" />
+      <workItem from="1740098698474" duration="489000" />
+      <workItem from="1743054929426" duration="6405000" />
+      <workItem from="1743553687397" duration="595000" />
+      <workItem from="1743600767651" duration="599000" />
+      <workItem from="1746502858118" duration="2461000" />
+      <workItem from="1746694074185" duration="591000" />
+      <workItem from="1746710182327" duration="596000" />
+      <workItem from="1747097142588" duration="593000" />
+      <workItem from="1747126188241" duration="598000" />
+      <workItem from="1747661325078" duration="598000" />
+      <workItem from="1751446653447" duration="653000" />
+      <workItem from="1751500519881" duration="596000" />
+      <workItem from="1751546197777" duration="594000" />
+      <workItem from="1751765872041" duration="594000" />
+      <workItem from="1751803694102" duration="651000" />
+      <workItem from="1751891886241" duration="596000" />
+      <workItem from="1752019826754" duration="1817000" />
+      <workItem from="1752106512361" duration="596000" />
+      <workItem from="1752192173300" duration="597000" />
+      <workItem from="1752452267358" duration="598000" />
+      <workItem from="1752537348004" duration="597000" />
+      <workItem from="1752624776584" duration="20323000" />
+      <workItem from="1752710691676" duration="1489000" />
+      <workItem from="1752796216353" duration="1229000" />
+      <workItem from="1753015005164" duration="22270000" />
+      <workItem from="1753228209194" duration="9995000" />
+      <workItem from="1753250038699" duration="13437000" />
+      <workItem from="1753313075167" duration="3265000" />
+      <workItem from="1753401082737" duration="18634000" />
+      <workItem from="1753663575719" duration="25117000" />
+      <workItem from="1753747683197" duration="20342000" />
+      <workItem from="1753794322770" duration="2086000" />
+      <workItem from="1753922671601" duration="1593000" />
+      <workItem from="1754007941969" duration="1309000" />
+      <workItem from="1754270268760" duration="1271000" />
+      <workItem from="1754351554114" duration="596000" />
+      <workItem from="1754438353504" duration="1000" />
+      <workItem from="1754469010578" duration="660000" />
+      <workItem from="1754524312883" duration="1321000" />
+      <workItem from="1754615896730" duration="596000" />
+      <workItem from="1755158227255" duration="1378000" />
+      <workItem from="1755217275555" duration="1194000" />
+      <workItem from="1755475227716" duration="2017000" />
+      <workItem from="1755607507560" duration="598000" />
+      <workItem from="1755734041193" duration="598000" />
+      <workItem from="1755820575449" duration="1204000" />
+      <workItem from="1756078565730" duration="725000" />
+      <workItem from="1756165986307" duration="594000" />
+      <workItem from="1756211825736" duration="1198000" />
+      <workItem from="1756891261337" duration="599000" />
+      <workItem from="1756945401326" duration="610000" />
+      <workItem from="1757031802897" duration="595000" />
+      <workItem from="1757073887656" duration="1197000" />
+      <workItem from="1757291753391" duration="592000" />
+      <workItem from="1757462980828" duration="2525000" />
+      <workItem from="1757765194527" duration="1031000" />
+      <workItem from="1757852556109" duration="1426000" />
+      <workItem from="1757897204701" duration="3442000" />
+      <workItem from="1757981755737" duration="599000" />
+      <workItem from="1757985307915" duration="298000" />
+      <workItem from="1757985926214" duration="34000" />
+      <workItem from="1758002559058" duration="13679000" />
+      <workItem from="1758112214382" duration="17947000" />
+      <workItem from="1758501917204" duration="11905000" />
+      <workItem from="1758585764974" duration="598000" />
+      <workItem from="1758673665197" duration="595000" />
+      <workItem from="1758846020335" duration="599000" />
+      <workItem from="1759105520018" duration="595000" />
+      <workItem from="1759190401954" duration="596000" />
+      <workItem from="1759970098310" duration="1934000" />
+      <workItem from="1760055349138" duration="594000" />
+      <workItem from="1760141556936" duration="599000" />
+      <workItem from="1760316166301" duration="595000" />
+      <workItem from="1760343024611" duration="1032000" />
+      <workItem from="1760604512701" duration="641000" />
+      <workItem from="1760659838516" duration="1229000" />
+      <workItem from="1761051536759" duration="7253000" />
+      <workItem from="1761700085972" duration="476000" />
     </task>
     <servers />
   </component>
@@ -213,92 +546,139 @@
     <option name="oldMeFiltersMigrated" value="true" />
   </component>
   <component name="WindowStateProjectService">
-    <state x="-1368" y="178" key="#Deployment" timestamp="1668386193266">
+    <state x="-1506" y="175" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1755158735964">
       <screen x="-1920" y="0" width="1920" height="1040" />
     </state>
-    <state x="-1368" y="178" key="#Deployment/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668386193266" />
-    <state x="-1506" y="175" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1668757047942">
+    <state x="-1506" y="175" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1755158735964" />
+    <state x="-1259" y="181" key="FileChooserDialogImpl" timestamp="1758016350135">
       <screen x="-1920" y="0" width="1920" height="1040" />
     </state>
-    <state x="-1506" y="175" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668757047942" />
-    <state x="191" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1280.680@0.0.1280.680" timestamp="1668505163469" />
-    <state x="-1213" y="320" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1668757490744">
+    <state x="-1259" y="181" key="FileChooserDialogImpl/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1758016350135" />
+    <state x="441" y="118" key="FileChooserDialogImpl/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757765623859" />
+    <state x="485" y="131" key="FileChooserDialogImpl/0.0.1408.752@0.0.1408.752" timestamp="1753357173995" />
+    <state width="1237" height="227" key="GridCell.Tab.0.bottom" timestamp="1761544976929">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1877" height="343" key="GridCell.Tab.0.bottom/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1761536921757" />
+    <state width="1237" height="227" key="GridCell.Tab.0.bottom/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1761544976929" />
+    <state width="1237" height="48" key="GridCell.Tab.0.bottom/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757855536041" />
+    <state width="1877" height="193" key="GridCell.Tab.0.bottom/0.0.1280.680/1920.0.1920.1040@1920.0.1920.1040" timestamp="1758112862405" />
+    <state width="1365" height="48" key="GridCell.Tab.0.bottom/0.0.1408.752@0.0.1408.752" timestamp="1753432642684" />
+    <state width="1237" height="227" key="GridCell.Tab.0.center" timestamp="1761544976929">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1877" height="343" key="GridCell.Tab.0.center/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1761536921757" />
+    <state width="1237" height="227" key="GridCell.Tab.0.center/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1761544976929" />
+    <state width="1237" height="48" key="GridCell.Tab.0.center/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757855536041" />
+    <state width="1877" height="193" key="GridCell.Tab.0.center/0.0.1280.680/1920.0.1920.1040@1920.0.1920.1040" timestamp="1758112862405" />
+    <state width="1365" height="48" key="GridCell.Tab.0.center/0.0.1408.752@0.0.1408.752" timestamp="1753432642684" />
+    <state width="1237" height="227" key="GridCell.Tab.0.left" timestamp="1761544976928">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1877" height="343" key="GridCell.Tab.0.left/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1761536921757" />
+    <state width="1237" height="227" key="GridCell.Tab.0.left/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1761544976928" />
+    <state width="1237" height="48" key="GridCell.Tab.0.left/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757855536041" />
+    <state width="1877" height="193" key="GridCell.Tab.0.left/0.0.1280.680/1920.0.1920.1040@1920.0.1920.1040" timestamp="1758112862405" />
+    <state width="1365" height="48" key="GridCell.Tab.0.left/0.0.1408.752@0.0.1408.752" timestamp="1753432642684" />
+    <state width="1237" height="227" key="GridCell.Tab.0.right" timestamp="1761544976929">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1877" height="343" key="GridCell.Tab.0.right/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1761536921757" />
+    <state width="1237" height="227" key="GridCell.Tab.0.right/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1761544976929" />
+    <state width="1237" height="48" key="GridCell.Tab.0.right/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757855536041" />
+    <state width="1877" height="193" key="GridCell.Tab.0.right/0.0.1280.680/1920.0.1920.1040@1920.0.1920.1040" timestamp="1758112862405" />
+    <state width="1365" height="48" key="GridCell.Tab.0.right/0.0.1408.752@0.0.1408.752" timestamp="1753432642684" />
+    <state width="1237" height="263" key="GridCell.Tab.1.bottom" timestamp="1761543712945">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1877" height="343" key="GridCell.Tab.1.bottom/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1761536928220" />
+    <state width="1237" height="263" key="GridCell.Tab.1.bottom/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1761543712945" />
+    <state width="1237" height="151" key="GridCell.Tab.1.bottom/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757855489983" />
+    <state width="1877" height="17" key="GridCell.Tab.1.bottom/0.0.1280.680/1920.0.1920.1040@1920.0.1920.1040" timestamp="1758112849443" />
+    <state width="1365" height="48" key="GridCell.Tab.1.bottom/0.0.1408.752@0.0.1408.752" timestamp="1753432642684" />
+    <state width="1237" height="263" key="GridCell.Tab.1.center" timestamp="1761543712945">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1877" height="343" key="GridCell.Tab.1.center/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1761536928220" />
+    <state width="1237" height="263" key="GridCell.Tab.1.center/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1761543712945" />
+    <state width="1237" height="151" key="GridCell.Tab.1.center/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757855489983" />
+    <state width="1877" height="17" key="GridCell.Tab.1.center/0.0.1280.680/1920.0.1920.1040@1920.0.1920.1040" timestamp="1758112849442" />
+    <state width="1365" height="48" key="GridCell.Tab.1.center/0.0.1408.752@0.0.1408.752" timestamp="1753432642683" />
+    <state width="1237" height="263" key="GridCell.Tab.1.left" timestamp="1761543712945">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1877" height="343" key="GridCell.Tab.1.left/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1761536928220" />
+    <state width="1237" height="263" key="GridCell.Tab.1.left/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1761543712945" />
+    <state width="1237" height="151" key="GridCell.Tab.1.left/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757855489983" />
+    <state width="1877" height="17" key="GridCell.Tab.1.left/0.0.1280.680/1920.0.1920.1040@1920.0.1920.1040" timestamp="1758112849442" />
+    <state width="1365" height="48" key="GridCell.Tab.1.left/0.0.1408.752@0.0.1408.752" timestamp="1753432642683" />
+    <state width="1237" height="263" key="GridCell.Tab.1.right" timestamp="1761543712945">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="1877" height="343" key="GridCell.Tab.1.right/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1761536928220" />
+    <state width="1237" height="263" key="GridCell.Tab.1.right/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1761543712945" />
+    <state width="1237" height="151" key="GridCell.Tab.1.right/0.0.1280.680/1920.0.1920.1040@0.0.1280.680" timestamp="1757855489983" />
+    <state width="1877" height="17" key="GridCell.Tab.1.right/0.0.1280.680/1920.0.1920.1040@1920.0.1920.1040" timestamp="1758112849443" />
+    <state width="1365" height="48" key="GridCell.Tab.1.right/0.0.1408.752@0.0.1408.752" timestamp="1753432642683" />
+    <state width="968" height="528" key="XDebugger.FullValuePopup" timestamp="1753756413500">
       <screen x="-1920" y="0" width="1920" height="1040" />
     </state>
-    <state x="-1213" y="320" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668757490744" />
-    <state x="-1180" y="275" key="FileChooserDialogImpl" timestamp="1668655659735">
+    <state width="968" height="528" key="XDebugger.FullValuePopup/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1753756413500" />
+    <state x="-1167" y="433" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2" timestamp="1753767268143">
       <screen x="-1920" y="0" width="1920" height="1040" />
     </state>
-    <state x="-1180" y="275" key="FileChooserDialogImpl/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668655659735" />
-    <state width="1877" height="261" key="GridCell.Tab.0.bottom" timestamp="1668757345640">
+    <state x="-1167" y="433" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1753767268143" />
+    <state x="-1416" y="249" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2" timestamp="1758522672002">
       <screen x="-1920" y="0" width="1920" height="1040" />
     </state>
-    <state width="1877" height="261" key="GridCell.Tab.0.bottom/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668757345640" />
-    <state width="1237" height="165" key="GridCell.Tab.0.bottom/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1668483843367" />
-    <state width="1237" height="430" key="GridCell.Tab.0.bottom/0.0.1280.680@0.0.1280.680" timestamp="1668505759298" />
-    <state width="1877" height="261" key="GridCell.Tab.0.center" timestamp="1668757345639">
+    <state x="-1416" y="249" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1758522672002" />
+    <state x="-1297" y="225" width="672" height="678" key="search.everywhere.popup" timestamp="1753670204782">
       <screen x="-1920" y="0" width="1920" height="1040" />
     </state>
-    <state width="1877" height="261" key="GridCell.Tab.0.center/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668757345639" />
-    <state width="1237" height="165" key="GridCell.Tab.0.center/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1668483843367" />
-    <state width="1237" height="430" key="GridCell.Tab.0.center/0.0.1280.680@0.0.1280.680" timestamp="1668505759298" />
-    <state width="1877" height="261" key="GridCell.Tab.0.left" timestamp="1668757345639">
-      <screen x="-1920" y="0" width="1920" height="1040" />
-    </state>
-    <state width="1877" height="261" key="GridCell.Tab.0.left/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668757345639" />
-    <state width="1237" height="165" key="GridCell.Tab.0.left/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1668483843367" />
-    <state width="1237" height="430" key="GridCell.Tab.0.left/0.0.1280.680@0.0.1280.680" timestamp="1668505759298" />
-    <state width="1877" height="261" key="GridCell.Tab.0.right" timestamp="1668757345640">
-      <screen x="-1920" y="0" width="1920" height="1040" />
-    </state>
-    <state width="1877" height="261" key="GridCell.Tab.0.right/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668757345640" />
-    <state width="1237" height="165" key="GridCell.Tab.0.right/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1668483843367" />
-    <state width="1237" height="430" key="GridCell.Tab.0.right/0.0.1280.680@0.0.1280.680" timestamp="1668505759298" />
-    <state width="1877" height="342" key="GridCell.Tab.1.bottom" timestamp="1668756183787">
-      <screen x="-1920" y="0" width="1920" height="1040" />
-    </state>
-    <state width="1877" height="342" key="GridCell.Tab.1.bottom/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668756183787" />
-    <state width="1237" height="336" key="GridCell.Tab.1.bottom/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1668481632375" />
-    <state width="1237" height="430" key="GridCell.Tab.1.bottom/0.0.1280.680@0.0.1280.680" timestamp="1668505760215" />
-    <state width="1877" height="342" key="GridCell.Tab.1.center" timestamp="1668756183787">
-      <screen x="-1920" y="0" width="1920" height="1040" />
-    </state>
-    <state width="1877" height="342" key="GridCell.Tab.1.center/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668756183787" />
-    <state width="1237" height="336" key="GridCell.Tab.1.center/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1668481632375" />
-    <state width="1237" height="430" key="GridCell.Tab.1.center/0.0.1280.680@0.0.1280.680" timestamp="1668505760215" />
-    <state width="1877" height="342" key="GridCell.Tab.1.left" timestamp="1668756183787">
-      <screen x="-1920" y="0" width="1920" height="1040" />
-    </state>
-    <state width="1877" height="342" key="GridCell.Tab.1.left/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668756183787" />
-    <state width="1237" height="336" key="GridCell.Tab.1.left/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1668481632375" />
-    <state width="1237" height="430" key="GridCell.Tab.1.left/0.0.1280.680@0.0.1280.680" timestamp="1668505760215" />
-    <state width="1877" height="342" key="GridCell.Tab.1.right" timestamp="1668756183787">
-      <screen x="-1920" y="0" width="1920" height="1040" />
-    </state>
-    <state width="1877" height="342" key="GridCell.Tab.1.right/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668756183787" />
-    <state width="1237" height="336" key="GridCell.Tab.1.right/0.0.1280.680/-1920.0.1920.1040@0.0.1280.680" timestamp="1668481632375" />
-    <state width="1237" height="430" key="GridCell.Tab.1.right/0.0.1280.680@0.0.1280.680" timestamp="1668505760215" />
-    <state x="-1459" y="164" width="1312" height="711" key="SettingsEditor" timestamp="1668386216014">
-      <screen x="-1920" y="0" width="1920" height="1040" />
-    </state>
-    <state x="-1459" y="164" width="1312" height="711" key="SettingsEditor/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668386216014" />
-    <state x="-1416" y="249" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2" timestamp="1668474074012">
-      <screen x="-1920" y="0" width="1920" height="1040" />
-    </state>
-    <state x="-1416" y="249" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1668474074012" />
+    <state x="-1297" y="225" width="672" height="678" key="search.everywhere.popup/0.0.1280.680/-1920.0.1920.1040@-1920.0.1920.1040" timestamp="1753670204782" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/fei/data_look.py</url>
-          <line>13</line>
-          <option name="timeStamp" value="5" />
+        <line-breakpoint suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/fei/dda.py</url>
+          <line>22</line>
+          <option name="timeStamp" value="18" />
+        </line-breakpoint>
+        <line-breakpoint suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/db_utils.py</url>
+          <line>901</line>
+          <option name="timeStamp" value="96" />
+        </line-breakpoint>
+        <line-breakpoint suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/db_utils.py</url>
+          <line>692</line>
+          <option name="timeStamp" value="97" />
+        </line-breakpoint>
+        <line-breakpoint suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_dd.py</url>
+          <line>1243</line>
+          <option name="timeStamp" value="187" />
+        </line-breakpoint>
+        <line-breakpoint suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/fei/d_look.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="222" />
+        </line-breakpoint>
+        <line-breakpoint suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/fei/haah.py</url>
+          <line>2197</line>
+          <option name="timeStamp" value="235" />
+        </line-breakpoint>
+        <line-breakpoint suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v3.py</url>
+          <line>288</line>
+          <option name="timeStamp" value="275" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/fei/pys_te.py</url>
-          <line>34</line>
-          <option name="timeStamp" value="29" />
+          <url>file://$PROJECT_DIR$/fei/translate_demo.py</url>
+          <line>49</line>
+          <option name="timeStamp" value="277" />
         </line-breakpoint>
       </breakpoints>
       <default-breakpoints>
@@ -311,13 +691,14 @@
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/bill_ai$pys_te.coverage" NAME="pys_te Coverage Results" MODIFIED="1668750133694" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
-    <SUITE FILE_PATH="coverage/bill_ai$kkyd.coverage" NAME="kkyd Coverage Results" MODIFIED="1668750515679" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
-    <SUITE FILE_PATH="coverage/bill_ai$ce_t__1_.coverage" NAME="ce_t (1) Coverage Results" MODIFIED="1668491908275" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei/build" />
-    <SUITE FILE_PATH="coverage/bill_ai$main.coverage" NAME="main Coverage Results" MODIFIED="1668757209885" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
-    <SUITE FILE_PATH="coverage/bill_ai$api.coverage" NAME="api Coverage Results" MODIFIED="1668579487821" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/bill_ai$ce_t.coverage" NAME="ce_t Coverage Results" MODIFIED="1668580865539" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
-    <SUITE FILE_PATH="coverage/bill_ai$deploy.coverage" NAME="deploy Coverage Results" MODIFIED="1668756289002" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/bill_ai$data_look.coverage" NAME="data_look Coverage Results" MODIFIED="1668419259291" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
+    <SUITE FILE_PATH="coverage/bill_ai$db_utils.coverage" NAME="db_utils Coverage Results" MODIFIED="1709191751013" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/bill_ai$app_dd.coverage" NAME="app_dd Coverage Results" MODIFIED="1698833443844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/bill_ai$haah.coverage" NAME="haah Coverage Results" MODIFIED="1743059945151" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
+    <SUITE FILE_PATH="coverage/bill_ai$translate_demo.coverage" NAME="translate_demo Coverage Results" MODIFIED="1761544976920" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
+    <SUITE FILE_PATH="coverage/bill_ai$dda.coverage" NAME="dda Coverage Results" MODIFIED="1697897796294" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
+    <SUITE FILE_PATH="coverage/bill_ai$main.coverage" NAME="main Coverage Results" MODIFIED="1758533276875" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/bill_ai$d_look.coverage" NAME="d_look Coverage Results" MODIFIED="1733825308968" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
+    <SUITE FILE_PATH="coverage/bill_ai$app_longji.coverage" NAME="app_longji Coverage Results" MODIFIED="1711079687500" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/bill_ai$request_demo.coverage" NAME="request_demo Coverage Results" MODIFIED="1753432642665" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
   </component>
 </project>

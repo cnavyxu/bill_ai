@@ -1,0 +1,16 @@
+
+Jpython:S1481]"2Remove the unused local variable "bill_len_split".(ÙÎ²
+Spython:S1481g"6Remove the unused local variable "media_amount_split".(ÅæÔ¬ÿÿÿÿÿ
+Spython:S1481j"6Remove the unused local variable "media_amount_split".(Ê¢õ¦øÿÿÿÿ
+Rpython:S1481\"5Remove the unused local variable "bill_len_no_split".(Éã½äşÿÿÿÿ
+[python:S1481n">Remove the unused local variable "max_residul_shift_no_split".(µ…û·øÿÿÿÿ
+Dpython:S1481‡"+Remove the unused local variable "cut_num".(¨ŠÔ¤
+Ipython:S1481Œ"+Remove the unused local variable "cut_num".(åËûùÿÿÿÿ
+Jpython:S1481„"1Remove the unused local variable "step1_payment".(¦ºå‘
+Hpython:S1481ƒ"/Remove the unused local variable "step1_bills".(Ğ÷´¿
+<python:S125€"Remove this commented out code.(Ê¦÷ÿşÿÿÿÿ
+Dpython:S1481¤"+Remove the unused local variable "cut_num".(¨ŠÔ¤
+Ipython:S1481©"+Remove the unused local variable "cut_num".(åËûùÿÿÿÿ
+opython:S1854ş"VRemove this assignment to local variable 'step2_now_payment'; the value is never used.(äòõç
+rpython:S3776Ç"TRefactor this function to reduce its Cognitive Complexity from 20 to the 15 allowed.(Ê®ìÈüÿÿÿÿ
+mpython:S3776Æ"TRefactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed.(•ÍŠ
