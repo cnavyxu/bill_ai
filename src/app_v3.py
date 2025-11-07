@@ -388,39 +388,3 @@ async def bill_ai(input: SingleBillV3):
     json.dump(res, open(save_path, 'w'))
     return res
 
-
-
-# from fastapi import APIRouter, Depends, Request, File, UploadFile
-# import fitz
-# import cv2
-# import numpy as np
-# import objgraph
-# import gc
-#
-# def pdf2images_fit(b_str_image, ratio=1.7):
-#     pdf_doc = fitz.open(stream=b_str_image, filetype='bytes')
-#     img_list = []
-#     for i in range(pdf_doc.pageCount):
-#         page = pdf_doc[i]
-#         zoom_x = zoom_y = ratio
-#         mat = fitz.Matrix(zoom_x, zoom_y)
-#         pix = page.getPixmap(matrix=mat)
-#         tt = pix.tobytes()
-#         img_decode = cv2.imdecode(np.frombuffer(tt, np.uint8), cv2.IMREAD_COLOR)
-#         img_list.append(img_decode)
-#         del pix
-#         del page
-#         del mat
-#         del tt
-#         del img_decode
-#     del pdf_doc
-#
-#     return img_list
-#
-# @base_router_v3.post('/hj_demo', description='单次配票模式')
-# async def hj_demo(file: UploadFile = File(...)):
-#     b_str = file.file.read()
-#     imgs = pdf2images_fit(b_str, ratio=3)
-#     gc.collect()
-#     # print(objgraph.show_most_common_types(limit=50))
-#     return {}

@@ -1,34 +1,0 @@
-
-dpython:S2208"GImport only needed names or import the module and then use its members.(Â“Úúÿÿÿÿ
-apython:S1854¥"IRemove this assignment to local variable 'ttl2'; the value is never used.(‘íL
-bpython:S1854¤"IRemove this assignment to local variable 'ttl1'; the value is never used.(´ß—’
-8python:S3626"Remove this redundant continue.(À–¬ˆ
-8python:S3626¢"Remove this redundant continue.(À–¬ˆ
-zpython:S117"^Rename this local variable "propertiesKey" to match the regular expression ^[_a-z][a-z0-9_]*$.(µÙ˜Àşÿÿÿÿ
-wpython:S117"`Rename this local variable "propertiesValue" to match the regular expression ^[_a-z][a-z0-9_]*$.(÷–ùå
-Dpython:S1481º"&Remove the unused local variable "uk".(… Êöıÿÿÿÿ
-Hpython:S1481s"+Remove the unused local variable "is_hard".(£Ú¾¶øÿÿÿÿ
-rpython:S3776"URefactor this function to reduce its Cognitive Complexity from 168 to the 15 allowed.(ÇÌÚÿÿÿÿÿ
-@python:S108h")Either remove or fill this block of code.(ã‘Û¾
-5python:S125z"Remove this commented out code.(Ë¤t
-Apython:S108Å")Either remove or fill this block of code.(ã‘Û¾
-8python:S3626ª"Remove this redundant continue.(À–¬ˆ
-8python:S3626½"Remove this redundant continue.(À–¬ˆ
-{python:S117ï"^Rename this local variable "propertiesKey" to match the regular expression ^[_a-z][a-z0-9_]*$.(µÙ˜Àşÿÿÿÿ
-xpython:S117ò"`Rename this local variable "propertiesValue" to match the regular expression ^[_a-z][a-z0-9_]*$.(÷–ùå
-Dpython:S1481Ö"&Remove the unused local variable "uk".(… Êöıÿÿÿÿ
-npython:S3776Ù"URefactor this function to reduce its Cognitive Complexity from 143 to the 15 allowed.(ˆŠíç
-<python:S125"Remove this commented out code.(…Ş¼õûÿÿÿÿ
-Apython:S108ã")Either remove or fill this block of code.(ã‘Û¾
-8python:S3626Ò"Remove this redundant continue.(À–¬ˆ
-8python:S3626å"Remove this redundant continue.(À–¬ˆ
-{python:S117¡"^Rename this local variable "propertiesKey" to match the regular expression ^[_a-z][a-z0-9_]*$.(µÙ˜Àşÿÿÿÿ
-xpython:S117¤"`Rename this local variable "propertiesValue" to match the regular expression ^[_a-z][a-z0-9_]*$.(÷–ùå
-Dpython:S1481ı"&Remove the unused local variable "uk".(… Êöıÿÿÿÿ
-spython:S3776‹"URefactor this function to reduce its Cognitive Complexity from 118 to the 15 allowed.(¯²¦œúÿÿÿÿ
-<python:S125Á"Remove this commented out code.(…Ş¼õûÿÿÿÿ
-Apython:S108ˆ")Either remove or fill this block of code.(ã‘Û¾
-{python:S117»"^Rename this local variable "propertiesKey" to match the regular expression ^[_a-z][a-z0-9_]*$.(µÙ˜Àşÿÿÿÿ
-xpython:S117¾"`Rename this local variable "propertiesValue" to match the regular expression ^[_a-z][a-z0-9_]*$.(÷–ùå
-mpython:S3776¥"TRefactor this function to reduce its Cognitive Complexity from 38 to the 15 allowed.(Ğ‹±
-7python:S125â"Remove this commented out code.(Ì›Á

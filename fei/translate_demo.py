@@ -35,7 +35,7 @@ def compose_input(cccc1, cccc2):
 
 if __name__ == '__main__':
 
-    url = "http://10.60.44.235:8003/v1/error_correction"
+    url = "http://10.60.44.235:3222/v1/error_correction"
     headers = {}
 
     csv_path = '/mnt/e/项目/融资合同/demo/banklocations.csv'
