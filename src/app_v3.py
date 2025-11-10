@@ -217,7 +217,7 @@ def save_new_list(new_bill_list):
         f.write(line_w)
 
 
-@base_router_v3.post('/bill_AI_batch', description='单次配票模式')
+@base_router_v3.post('/bill_AI_batch', description='批量配票模式')
 async def bill_ai_batch(input: BatchBillV3):
     json_data = jsonable_encoder(input)
     save_path = os.path.join(DEBUG_DIR, '{}.json'.format(input.batchNo))
@@ -285,7 +285,7 @@ async def bill_ai_batch(input: BatchBillV3):
 
 
 
-
+    #循环票据批次
     for k, payment_blob in enumerate(res_payment_order_list):
         if input.splitBillFavorite == '1':
             res, is_success = dl_function.main_match_batch_single_v3_no_split(input, payment_blob, sortrules,

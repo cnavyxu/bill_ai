@@ -272,6 +272,11 @@ def main_match_batch_single_v3_split(input, payment_blob, sortrules, used_set, a
         if iter_epoch > max_epoch//2:
             action_residual = input.residual
         for i in range(len(now_bills)):
+            #todo billCanSelectedNum 票据张数
+            #todo 1/2条件
+            #todo minSplitAmount 实际用的
+            #todo minNeedSpiltAmount 剩余可用
+
             if abs(iis - BILL_STACK.num_sum) < conf.EPS:
                 break
             iter_num += 1
@@ -325,7 +330,7 @@ def main_match_batch_single_v3_split(input, payment_blob, sortrules, used_set, a
                             next_bills.append(bill_i)
 
         iter_epoch += 1
-
+        #todo 每次排序会有概率死循环
         if iis - conf.EPS < BILL_STACK.num_sum < iis + conf.EPS or (iis - BILL_STACK.num_sum) < action_residual+conf.EPS :
             break
         else:
@@ -377,6 +382,7 @@ def main_match_batch_single_v3_split(input, payment_blob, sortrules, used_set, a
 
     at = is_success(schemes_step2, input.residual, input.billCanSelectedNum)
     if at:
+        #todo 更新逻辑
         update_map_all(schemes_step2['billVos'], all_bill_map, used_set, input.isPreresolution)
         return schemes_step2, at
     else:
@@ -575,18 +581,18 @@ def main_match_batch_single_v3_no_split(input, payment_blob, sortrules, used_set
             if propertiesValue==2:
 
                 is_back_path = True
-
+    #计算评分
     fuyu_sort_num_v2(bills_filtered, is_back_path, org_id, back_path_list, sort_level_blob=input.sortRules, payment=payamount)
     tmp_all = sorted(bills_filtered, key=lambda a: a['fu_num'])
     #todo 这里严格按照fu_num 来进行排序了
 
-    is_set = is_set_preorder(tmp_all)    #todo 判断是否设置了优先级
+    is_set = is_set_preorder(tmp_all)    #todo 判断是否设置了优先级，指定了是否有歧义的排序
 
-    payamount_def, cut_ratio = define_payamount(payamount, conf.COMPUTE_MAX, 0)
+    payamount_def, cut_ratio = define_payamount(payamount, conf.COMPUTE_MAX, 0)  #归一化
 
     id2amount_map, new_bill_list, is_best = wrap_bills_v3_fenduan(tmp_all, input.sortmode, cut_ratio, '0')
 
-    new_bill_list = new_bill_list[-1000:]
+    new_bill_list = new_bill_list[-1000:]   #todo 考虑计算量折中
 
     if len(new_bill_list) == 0:
         schemes_step2 = {
@@ -600,12 +606,13 @@ def main_match_batch_single_v3_no_split(input, payment_blob, sortrules, used_set
         return schemes_step2, False
     else:
         resl = input.residual
-        if input.residual >= 214748364:
+        if input.residual >= 214748364: #todo int 最大类型
             resl = 214748364
         if is_set:
             new_bill_list = sorted(new_bill_list, key=lambda a: a.fu_number)
         else:
             new_bill_list = sorted(new_bill_list, key=lambda a: a.amount)
+        #也是近似
         st = db.db_process_v4(new_bill_list, int(payamount_def), int(resl), is_best, payamount, input.billCanSelectedNum, int(0))
         # st = db.db_process_v4(new_bill_list, int(payamount_def), int(resl), is_best, payamount,
         #                       5, int(0))

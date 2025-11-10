@@ -1,10 +1,0 @@
-
-qpython:S3776"TRefactor this function to reduce its Cognitive Complexity from 54 to the 15 allowed.(¯©ßşÿÿÿÿ
-qpython:S117²"YRename this local variable "sorRules" to match the regular expression ^[_a-z][a-z0-9_]*$.(Ñ¸Â¼
-{python:S117Ö"^Rename this local variable "propertiesKey" to match the regular expression ^[_a-z][a-z0-9_]*$.(µÙ˜Àşÿÿÿÿ
-xpython:S117Ù"`Rename this local variable "propertiesValue" to match the regular expression ^[_a-z][a-z0-9_]*$.(÷–ùå
-Lpython:S1481Ô"3Remove the unused local variable "back_sort_value".(Æ½şÁ
-Qpython:S1481Ú"3Remove the unused local variable "back_sort_value".(ƒì«×úÿÿÿÿ
-kpython:S3776À"TRefactor this function to reduce its Cognitive Complexity from 94 to the 15 allowed.(“ù|
-Apython:S108‡")Either remove or fill this block of code.(ã‘Û¾
-Apython:S108")Either remove or fill this block of code.(ã‘Û¾
