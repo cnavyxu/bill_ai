@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Remote Python 3.6.8 (sftp://root@10.60.44.51:2233/root/miniconda3/envs/bill_ai/bin/python)" />
+  </component>
   <component name="JavaScriptSettings">
     <option name="languageLevel" value="ES6" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="Remote Python 3.6.8 (sftp://jiangweidong@127.0.0.1:22/home/jiangweidong/.pyenv/versions/env_3.6.8/bin/python)" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="Remote Python 3.6.8 (sftp://root@10.60.44.51:2233/root/miniconda3/envs/bill_ai/bin/python)" project-jdk-type="Python SDK" />
 </project>
