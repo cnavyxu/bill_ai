@@ -9,6 +9,20 @@
           </mappings>
         </serverdata>
       </paths>
+      <paths name="root@10.60.44.95:3333 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/data/bill" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="sft">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/data/hiking/bill_ai" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
     </serverData>
     <option name="myAutoUpload" value="ALWAYS" />
   </component>

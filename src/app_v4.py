@@ -519,6 +519,7 @@ def bill_ai_batch(input: BatchBillV3):
                         tmp = {'id': bill_j['id'], 'useAmount': bill_j['usableAmount'], 'childBillFrom': None,
                                'childBillTo': None}
                         res['billVos'].append(tmp)
+                    db_utils.update_map_all(step1_res_bills, all_bill_map, used_set, input.isPreresolution)
                     db_utils.update_map_all(step2_res_bills, all_bill_map, used_set, input.isPreresolution)
         if is_success:
             complete_num += 1

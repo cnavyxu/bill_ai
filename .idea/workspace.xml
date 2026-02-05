@@ -23,15 +23,36 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6d3b26ee-b7f0-4f13-96f8-f384edc23c8d" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/cpp/build.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/db.cpython-36m-x86_64-linux-gnu_217.so" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/bill_ai.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/bill_ai.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/deployment.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/deployment.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cpp/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/cpp/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/12_ge.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/api.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/batch_data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/byd_data_process.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/ce_t.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/d_look.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/data_look.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/dda.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/deploy.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/get_v2_input.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/grequest.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/haah.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/hash" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/intelligent_matching.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/kkyd.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/osra.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/pys_te.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/request.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/request_demo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/translate_demo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/副本.xls" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fei/哈哈.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app_v4.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/app_v4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/db.cpython-36m-x86_64-linux-gnu.so" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/dist/main" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,9 +69,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="2Wpn5bWA9aRRotm1VGQCcKQ6pjx" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -59,24 +80,34 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Python.app_v4.executor": "Run",
     "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "dev",
+    "last_opened_file_path": "/Users/xuduo/findGard/智能配票/bill_ai/src",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="E:\project_py\bill_ai\cpp" />
-    </key>
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+      <recent name="$PROJECT_DIR$/cpp" />
+      <recent name="$PROJECT_DIR$" />
       <recent name="E:\project_py\bill_ai" />
       <recent name="E:\project_py\bill_ai\src" />
-      <recent name="E:\project_py\bill_ai\fei" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+      <recent name="E:\project_py\bill_ai\cpp" />
     </key>
   </component>
   <component name="RunManager" selected="Python.main">
-    <configuration name="d_look" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="app_v4" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="bill_ai" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -85,12 +116,12 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/fei" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/fei/d_look.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/app_v4.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -192,7 +223,7 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Python.d_look" />
+      <item itemvalue="Python.app_v4" />
       <item itemvalue="Python.haah" />
       <item itemvalue="Python.main" />
       <item itemvalue="Python.request_demo" />
@@ -201,10 +232,10 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python.main" />
+        <item itemvalue="Python.app_v4" />
         <item itemvalue="Python.translate_demo" />
         <item itemvalue="Python.request_demo" />
         <item itemvalue="Python.haah" />
-        <item itemvalue="Python.d_look" />
       </list>
     </recent_temporary>
   </component>
@@ -559,11 +590,18 @@
       <workItem from="1762239779668" duration="605000" />
       <workItem from="1762342583700" duration="6022000" />
       <workItem from="1762433502748" duration="11988000" />
+      <workItem from="1766640799236" duration="868000" />
+      <workItem from="1766712206763" duration="4912000" />
+      <workItem from="1770025697593" duration="14592000" />
+      <workItem from="1770085625762" duration="19249000" />
+      <workItem from="1770168665693" duration="19740000" />
+      <workItem from="1770201177207" duration="161000" />
+      <workItem from="1770201349370" duration="7908000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="2" />
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -614,6 +652,76 @@
           <line>49</line>
           <option name="timeStamp" value="277" />
         </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>660</line>
+          <option name="timeStamp" value="279" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>680</line>
+          <option name="timeStamp" value="281" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>548</line>
+          <option name="timeStamp" value="283" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>505</line>
+          <option name="timeStamp" value="284" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>458</line>
+          <option name="timeStamp" value="296" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>432</line>
+          <option name="timeStamp" value="298" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>476</line>
+          <option name="timeStamp" value="301" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>478</line>
+          <option name="timeStamp" value="302" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>479</line>
+          <option name="timeStamp" value="303" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>560</line>
+          <option name="timeStamp" value="304" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/dl_function.py</url>
+          <line>550</line>
+          <option name="timeStamp" value="305" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/app_v4.py</url>
+          <line>512</line>
+          <option name="timeStamp" value="306" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/db_utils.py</url>
+          <line>1369</line>
+          <option name="timeStamp" value="308" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/db_utils.py</url>
+          <line>1375</line>
+          <option name="timeStamp" value="310" />
+        </line-breakpoint>
       </breakpoints>
       <default-breakpoints>
         <breakpoint type="python-exception">
@@ -626,11 +734,12 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/bill_ai$request_demo.coverage" NAME="request_demo Coverage Results" MODIFIED="1753432642665" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
-    <SUITE FILE_PATH="coverage/bill_ai$main.coverage" NAME="main Coverage Results" MODIFIED="1766481478108" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/bill_ai$main.coverage" NAME="main Coverage Results" MODIFIED="1770196113553" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/bill_ai$db_utils.coverage" NAME="db_utils Coverage Results" MODIFIED="1709191751013" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/bill_ai$app_longji.coverage" NAME="app_longji Coverage Results" MODIFIED="1711079687500" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/bill_ai$dda.coverage" NAME="dda Coverage Results" MODIFIED="1697897796294" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
     <SUITE FILE_PATH="coverage/bill_ai$haah.coverage" NAME="haah Coverage Results" MODIFIED="1743059945151" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
+    <SUITE FILE_PATH="coverage/bill_ai$app_v4.coverage" NAME="app_v4 Coverage Results" MODIFIED="1770085809545" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/bill_ai$translate_demo.coverage" NAME="translate_demo Coverage Results" MODIFIED="1762393645145" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
     <SUITE FILE_PATH="coverage/bill_ai$d_look.coverage" NAME="d_look Coverage Results" MODIFIED="1733825308968" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
     <SUITE FILE_PATH="coverage/bill_ai$app_dd.coverage" NAME="app_dd Coverage Results" MODIFIED="1698833443844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
