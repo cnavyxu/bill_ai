@@ -8,7 +8,7 @@ sys.path.append('../../bill_ai_hx')
 sys.path.append('../../bill_ai')
 import uvicorn
 port = sys.argv[1]
-# port = 3266
+port = 3267
 from fastapi import FastAPI, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 log_config = uvicorn.config.LOGGING_CONFIG

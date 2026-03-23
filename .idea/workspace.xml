@@ -23,41 +23,23 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6d3b26ee-b7f0-4f13-96f8-f384edc23c8d" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/src/db.cpython-36m-x86_64-linux-gnu_217.so" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/bill_ai.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/bill_ai.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/deployment.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/deployment.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask2agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/12_ge.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/api.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/batch_data.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/byd_data_process.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/ce_t.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/d_look.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/data_look.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/dda.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/deploy.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/get_v2_input.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/grequest.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/haah.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/hash" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/intelligent_matching.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/kkyd.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/osra.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/pys_te.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/request.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/request_demo.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/translate_demo.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/副本.xls" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/fei/哈哈.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app_v4.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/app_v4.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/db.cpython-36m-x86_64-linux-gnu.so" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/dist/main" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/部署.md" beforeDir="false" afterPath="$PROJECT_DIR$/部署.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/xuduo/findGard/智能配票/bill_ai" value="2Wpn5bWA9aRRotm1VGQCcKQ6pjx" />
+    </persistenceIdMap>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -78,21 +60,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.app_v4.executor": "Run",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "dev",
-    "last_opened_file_path": "/Users/xuduo/findGard/智能配票/bill_ai/src",
-    "node.js.detected.package.eslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.app_v4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/xuduo/findGard/智能配票/bill_ai/src&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src" />
@@ -596,7 +579,12 @@
       <workItem from="1770085625762" duration="19249000" />
       <workItem from="1770168665693" duration="19740000" />
       <workItem from="1770201177207" duration="161000" />
-      <workItem from="1770201349370" duration="7908000" />
+      <workItem from="1770201349370" duration="8355000" />
+      <workItem from="1770346829542" duration="112000" />
+      <workItem from="1770686317156" duration="300000" />
+      <workItem from="1772439837858" duration="52000" />
+      <workItem from="1774244879566" duration="8453000" />
+      <workItem from="1774254893315" duration="984000" />
     </task>
     <servers />
   </component>
@@ -734,7 +722,7 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/bill_ai$request_demo.coverage" NAME="request_demo Coverage Results" MODIFIED="1753432642665" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
-    <SUITE FILE_PATH="coverage/bill_ai$main.coverage" NAME="main Coverage Results" MODIFIED="1770196113553" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/bill_ai$main.coverage" NAME="main Coverage Results" MODIFIED="1774255535721" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/bill_ai$db_utils.coverage" NAME="db_utils Coverage Results" MODIFIED="1709191751013" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/bill_ai$app_longji.coverage" NAME="app_longji Coverage Results" MODIFIED="1711079687500" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
     <SUITE FILE_PATH="coverage/bill_ai$dda.coverage" NAME="dda Coverage Results" MODIFIED="1697897796294" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
@@ -743,5 +731,13 @@
     <SUITE FILE_PATH="coverage/bill_ai$translate_demo.coverage" NAME="translate_demo Coverage Results" MODIFIED="1762393645145" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
     <SUITE FILE_PATH="coverage/bill_ai$d_look.coverage" NAME="d_look Coverage Results" MODIFIED="1733825308968" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fei" />
     <SUITE FILE_PATH="coverage/bill_ai$app_dd.coverage" NAME="app_dd Coverage Results" MODIFIED="1698833443844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
   </component>
 </project>
